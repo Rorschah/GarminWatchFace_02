@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="B419FE7D85D4446B8CDBA9CEC3A198FD" type="watchface"
+        name="@Strings.AppName" entry="AnthraciteApp" launcherIcon="@Drawables.LauncherIcon"
+        minSdkVersion="6.0.0">
+        <iq:products>
+            <iq:product id="fenix9pro47mm"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="SensorHistory"/>
+            <iq:uses-permission id="ComplicationSubscriber"/>
+        </iq:permissions>
+        <iq:languages><iq:language>eng</iq:language></iq:languages>
+    </iq:application>
+</iq:manifest>
